@@ -1,0 +1,57 @@
+/* Minimal black-and-white styles */
+* { box-sizing: border-box; }
+:root { --field-width: 260px; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+.minimal-container {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+}
+
+.stack { max-width: 90vw; }
+
+.minimal-wrap {
+  display: flex;
+  gap: 8px;
+}
+
+.minimal-input {
+  width: var(--field-width);
+  padding: 8px 10px;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+}
+
+.minimal-button {
+  padding: 8px 14px;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.minimal-button:active { transform: translateY(1px); }
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0 0;
+  width: var(--field-width);
+}
+
+.task-item {
+  padding: 8px 10px;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  margin-top: -1px; /* collapse borders for a clean stack */
+}
